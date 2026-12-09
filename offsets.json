@@ -1,0 +1,189 @@
+{
+  "version": "164",
+  "package_name": "com.linecorp.LGRGS",
+  "target_lib": "libgame.so",
+  "features": [
+    {
+      "id": "antiReport",
+      "name": "กันรายงาน (Anti-Report) [แนะนำเปิดตลอด]",
+      "category": "Safety",
+      "patches": [
+        {
+          "offset": "0x01930B30",
+          "patch_hex": "1F 20 03 D5",
+          "orig_hex": "EA F6 0D 94"
+        }
+      ]
+    },
+    {
+      "id": "autoWin",
+      "name": "แพ้=ชนะทันที (Auto Win)",
+      "category": "Battle",
+      "patches": [
+        {
+          "offset": "0x01956500",
+          "patch_hex": "88 E9 A7 72",
+          "orig_hex": "E8 F1 A7 72"
+        }
+      ]
+    },
+    {
+      "id": "highDamage",
+      "name": "ตีแรง (High Damage 12-Byte)",
+      "category": "Battle",
+      "patches": [
+        {
+          "offset": "0x00CDC484",
+          "patch_hex": "F8 FF 9F 52 F8 FF AF 72 00 08 20 1E",
+          "orig_hex": "1F 3C 00 72 20 01 00 54 00 09 20 1E"
+        }
+      ]
+    },
+    {
+      "id": "towerDamage",
+      "name": "ตีป้อมแรง (Tower Damage)",
+      "category": "Battle",
+      "patches": [
+        {
+          "offset": "0x00CDC4CC",
+          "patch_hex": "F8 FF 9F 52",
+          "orig_hex": "18 01 39 1E"
+        }
+      ]
+    },
+    {
+      "id": "noUnitCooldown",
+      "name": "ปล่อยตัว 0วิ (No Unit Cooldown)",
+      "category": "Battle",
+      "patches": [
+        {
+          "offset": "0x00C7A558",
+          "patch_hex": "1F 20 03 D5",
+          "orig_hex": "20 21 20 1E"
+        },
+        {
+          "offset": "0x00C7A584",
+          "patch_hex": "1F BC 02 B1",
+          "orig_hex": "00 09 20 1E"
+        }
+      ]
+    },
+    {
+      "id": "fastMove",
+      "name": "วิ่งไว (Fast Move / Speed Patch)",
+      "category": "Battle",
+      "patches": [
+        {
+          "offset": "0x01956500",
+          "patch_hex": "28 D3 A7 72",
+          "orig_hex": "E8 F1 A7 72"
+        }
+      ]
+    },
+    {
+      "id": "noRocketDamage",
+      "name": "จรวดไม่มีดาเมจ (No Rocket Damage)",
+      "category": "Defense",
+      "patches": [
+        {
+          "offset": "0x00C5DAAC",
+          "patch_hex": "1F 20 03 D5",
+          "orig_hex": "88 56 A8 52"
+        }
+      ]
+    },
+    {
+      "id": "autoKill",
+      "name": "ตายออโต้ 100% (Auto Kill Full Suite)",
+      "category": "Battle",
+      "patches": [
+        { "offset": "0x00CCBFAC", "patch_hex": "E8 F3 00 32", "orig_hex": "08 59 B8 52" },
+        { "offset": "0x00CCBF98", "patch_hex": "C0 01 00 37", "orig_hex": "C0 01 00 36" },
+        { "offset": "0x00CCC070", "patch_hex": "1F 20 03 D5", "orig_hex": "68 25 00 54" },
+        { "offset": "0x00CCC1A0", "patch_hex": "1F 20 03 D5", "orig_hex": "E0 1B 00 37" },
+        { "offset": "0x00CCC110", "patch_hex": "1F 20 03 D5", "orig_hex": "6B 20 00 54" },
+        { "offset": "0x00CCC438", "patch_hex": "1F 20 03 D5", "orig_hex": "20 07 00 B4" },
+        { "offset": "0x00C10244", "patch_hex": "1F 20 03 D5", "orig_hex": "21 FE FF 54" },
+        { "offset": "0x00C10318", "patch_hex": "1F 20 03 D5", "orig_hex": "21 FE FF 54" },
+        { "offset": "0x00C103EC", "patch_hex": "1F 20 03 D5", "orig_hex": "21 FE FF 54" },
+        { "offset": "0x00C104C0", "patch_hex": "1F 20 03 D5", "orig_hex": "21 FE FF 54" },
+        { "offset": "0x00CC9318", "patch_hex": "1F 20 03 D5", "orig_hex": "E8 00 00 37" },
+        { "offset": "0x00CF8BC0", "patch_hex": "1F 20 03 D5", "orig_hex": "C1 01 00 54" },
+        { "offset": "0x00CF8BDC", "patch_hex": "1F 20 03 D5", "orig_hex": "E8 00 00 37" },
+        { "offset": "0x00CC6DDC", "patch_hex": "1F 20 03 D5", "orig_hex": "21 AD FF 54" }
+      ]
+    },
+    {
+      "id": "zoomOut",
+      "name": "ซูมไกล (Zoom Out)",
+      "category": "Visual",
+      "patches": [
+        {
+          "offset": "0x00C5B050",
+          "patch_hex": "0A 5C 21 1E",
+          "orig_hex": "0A 4C 21 1E"
+        }
+      ]
+    },
+    {
+      "id": "enemyStop",
+      "name": "Monsterยืนนิ่ง (Enemy Stop)",
+      "category": "Battle",
+      "patches": [
+        {
+          "offset": "0x00D45910",
+          "patch_hex": "21 00 80 52",
+          "orig_hex": "E1 03 00 2A"
+        }
+      ]
+    },
+    {
+      "id": "bossHp",
+      "name": "Bossยืนนิ่ง / เลือด 1 (Boss HP)",
+      "category": "Battle",
+      "patches": [
+        {
+          "offset": "0x00B8A514",
+          "patch_hex": "60 50 00 71",
+          "orig_hex": "00 10 2E 1E"
+        }
+      ]
+    },
+    {
+      "id": "rocketSpeed",
+      "name": "จรวดออกไว (Rocket Speed)",
+      "category": "Battle",
+      "patches": [
+        {
+          "offset": "0x00B85C28",
+          "patch_hex": "1F BC 02 B1",
+          "orig_hex": "00 09 20 1E"
+        }
+      ]
+    },
+    {
+      "id": "noMineralCooldown",
+      "name": "อัพแร่รัว (No Mineral Cooldown)",
+      "category": "Battle",
+      "patches": [
+        {
+          "offset": "0x00B859E8",
+          "patch_hex": "1F BC 02 B1",
+          "orig_hex": "00 09 20 1E"
+        }
+      ]
+    },
+    {
+      "id": "extendRange",
+      "name": "ตีไกล (Extend Range)",
+      "category": "Battle",
+      "patches": [
+        {
+          "offset": "0x00C027EC",
+          "patch_hex": "1F 00 00 F1",
+          "orig_hex": "00 41 20 1E"
+        }
+      ]
+    }
+  ]
+}
